@@ -1,0 +1,1 @@
+This wiki will provide information on routines used to test the quality of data in SEAD, and it's presentation in different forms (e.g. in https://browser.sead.se/, GeoJSON exports, in the actual database). This will include data input and editing routines.
